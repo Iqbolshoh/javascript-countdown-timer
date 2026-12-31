@@ -25,13 +25,17 @@ body {
     width: 255px;
     height: 80px;
     background: #F5FDC6;
-    font-size: 72px;
+    font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, "DejaVu Sans Mono", monospace;
+    font-variant-numeric: tabular-nums;
+    font-size: 64px;
+    line-height: 80px;
     color: #0E131F;
     margin: 20px;
-    letter-spacing: 11px;
+    letter-spacing: 8px;
+    text-indent: 8px;
     text-align: center;
     border-radius: 7px;
-    cursor: pointer;
+    overflow: hidden;
 }
 
 .buttons {
@@ -82,9 +86,11 @@ button {
     #time {
         width: 230px;
         height: 55px;
-        letter-spacing: 9px;
+        line-height: 55px;
+        letter-spacing: 6px;
+        text-indent: 6px;
         border-radius: 7px;
-        font-size: 48px;
+        font-size: 46px;
     }
 
     .buttons {
